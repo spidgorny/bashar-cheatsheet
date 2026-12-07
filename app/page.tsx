@@ -125,7 +125,7 @@ export default function Home() {
           Source: Seven Sequential Steps of Manifestation
         </Link>
       </section>
-      <div className="bg-orange-500 rounded p-3">
+      <div className="bg-orange-500 rounded p-3 md:col-span-2">
         <div className="flex justify-between">
           <h1 className="text-3xl mb-3">Sacred Circuits</h1>
           <div>
