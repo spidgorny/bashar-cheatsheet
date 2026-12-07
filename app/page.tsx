@@ -1,5 +1,5 @@
 import Link from "next/link";
-import Image from "next/image";
+import SacredCircuitsCarousel from "./sacred-circuits-carousel";
 
 export default function Home() {
   return (
@@ -141,98 +141,7 @@ export default function Home() {
             </div>
           </div>
         </div>
-        <ul>
-          <li>
-            <figure>
-              <Image src="/1.png" width={300} height={300} alt="" />
-              <figcaption className="text-center">Center</figcaption>
-            </figure>
-          </li>
-          <li>
-            <figure>
-              <Image src="/2.png" width={300} height={300} alt="" />
-              <figcaption className="text-center">Expand</figcaption>
-            </figure>
-          </li>
-          <li>
-            <figure>
-              <Image src="/3.png" width={300} height={300} alt="" />
-              <figcaption className="text-center">Balance</figcaption>
-            </figure>
-          </li>
-          <li>
-            <figure>
-              <Image src="/4.png" width={300} height={300} alt="" />
-              <figcaption className="text-center">Prepare</figcaption>
-            </figure>
-          </li>
-          <li>
-            <figure>
-              <Image src="/5.png" width={300} height={300} alt="" />
-              <figcaption className="text-center">Express</figcaption>
-            </figure>
-          </li>
-          <li>
-            <figure>
-              <Image src="/6.png" width={300} height={300} alt="" />
-              <figcaption className="text-center">Extend</figcaption>
-            </figure>
-          </li>
-          <li>
-            <figure>
-              <Image src="/7.png" width={300} height={300} alt="" />
-              <figcaption className="text-center">Unlock</figcaption>
-            </figure>
-          </li>
-          <li>
-            <figure>
-              <Image src="/8.png" width={300} height={300} alt="" />
-              <figcaption className="text-center">Flow</figcaption>
-            </figure>
-          </li>
-          <li>
-            <figure>
-              <Image src="/9.png" width={300} height={300} alt="" />
-              <figcaption className="text-center">Receive</figcaption>
-            </figure>
-          </li>
-          <li>
-            <figure>
-              <Image src="/10.png" width={300} height={300} alt="" />
-              <figcaption className="text-center">Relate</figcaption>
-            </figure>
-          </li>
-          <li>
-            <figure>
-              <Image src="/11.png" width={300} height={300} alt="" />
-              <figcaption className="text-center">Realize</figcaption>
-            </figure>
-          </li>
-          <li>
-            <figure>
-              <Image src="/12.png" width={300} height={300} alt="" />
-              <figcaption className="text-center">Act</figcaption>
-            </figure>
-          </li>
-          <li>
-            <figure>
-              <Image src="/13.png" width={300} height={300} alt="" />
-              <figcaption className="text-center">Transform</figcaption>
-            </figure>
-          </li>
-          <li>
-            <figure>
-              <Image src="/14.png" width={300} height={300} alt="" />
-              <figcaption className="text-center">Connect</figcaption>
-            </figure>
-          </li>
-          <li>
-            <figure>
-              <Image src="/15.png" width={300} height={300} alt="" />
-              <figcaption className="text-center">Manifest</figcaption>
-            </figure>
-          </li>
-        </ul>
+        <SacredCircuitsCarousel />
       </div>
     </main>
   );
