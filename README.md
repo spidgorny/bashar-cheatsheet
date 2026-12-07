@@ -34,3 +34,19 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+
+## Deploy on GitHub Pages
+
+In the repository's **Settings → Pages**, set the build and deployment source
+to **GitHub Actions**. The Pages workflow deploys pushes to `master` and can
+also be started manually from the Actions tab. It uses the configured Pages
+base path, including the repository subpath when applicable.
+
+To build the Pages export locally:
+
+```bash
+GITHUB_PAGES=true NEXT_PUBLIC_BASE_PATH=/bashar-cheatsheet npm run build
+```
+
+The static site is written to `out/`. Ordinary builds continue to use the
+standard Next.js server configuration.

@@ -24,6 +24,7 @@ const circuits = [
 export default function SacredCircuitsCarousel() {
   const [index, setIndex] = useState(0);
   const dialogRef = useRef<HTMLDialogElement>(null);
+  const imageSrc = `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/${index + 1}.png`;
 
   function showPrevious() {
     setIndex((current) => (current - 1 + circuits.length) % circuits.length);
@@ -47,7 +48,7 @@ export default function SacredCircuitsCarousel() {
           onClick={() => dialogRef.current?.showModal()}
         >
           <Image
-            src={`/${index + 1}.png`}
+            src={imageSrc}
             width={300}
             height={300}
             alt=""
@@ -108,7 +109,7 @@ export default function SacredCircuitsCarousel() {
           >
             <div className="relative min-h-0 w-full flex-1">
               <Image
-                src={`/${index + 1}.png`}
+                src={imageSrc}
                 alt=""
                 fill
                 sizes="100vw"
