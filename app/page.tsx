@@ -47,39 +47,77 @@ export default function Home() {
       </div>
       <div className="bg-pink-500 rounded p-3">
         <h1 className="text-3xl mb3">The Five Laws of Creation</h1>
-
+        <p>In Bashar&apos;s teaching:</p>
         <ol className="my-3 list-decimal list-inside space-y-3">
-          <li>You exist</li>
-          <li>Everything is here and now</li>
-          <li>The One is the All and the All are the One</li>
-          <li>What you put out is what you get back</li>
-          <li>Everything changes, except the first 4 Laws</li>
+          <li>
+            <strong>You exist</strong>
+            <p className="mt-1">
+              Consciousness is understood as enduring rather than ending. Its
+              expression can take different forms over time.
+            </p>
+          </li>
+          <li>
+            <strong>Everything is here and now</strong>
+            <p className="mt-1">
+              All experiences are viewed as perspectives on a single present
+              moment. From that perspective, the past and future are related to
+              how the present is experienced.
+            </p>
+          </li>
+          <li>
+            <strong>The One is the All and the All are the One</strong>
+            <p className="mt-1">
+              Each individual is seen as an expression of a larger whole.
+              Separation is a perspective within an interconnected creation.
+            </p>
+          </li>
+          <li>
+            <strong>What you put out is what you get back</strong>
+            <p className="mt-1">
+              Bashar connects a person&apos;s experiences with the interaction
+              of beliefs, emotions, and actions. Becoming aware of these can
+              help a person make more intentional choices.
+            </p>
+          </li>
+          <li>
+            <strong>Everything changes, except the first 4 Laws</strong>
+            <p className="mt-1">
+              Forms and circumstances are understood to be continually changing.
+              The first four laws are presented as the constant framework
+              within which those changes occur.
+            </p>
+          </li>
         </ol>
-      </div>
-      <div className="bg-sky-500 rounded p-3">
-        <h1 className="text-3xl mb-3">Sacred Circuitry</h1>
-        <p className="mb-3">
-          Directions: Look at each one for 1 minute (In order from left to
-          right, top to bottom) and allow yourself to feel the different states
-          of each symbol, feel the activation of these states, observe and
-          absorb each symbol and the concept attached as you go through them. It
-          only takes 15 minutes to reprogram your brain to be more sensitive to
-          higher vibrational energy and function as a more loving, holistic,
-          multidimensional being with a broader view than just the physical. The
-          brain is like plastic and can be rewired/remolded after only 15
-          minutes. You are this flexible and this powerful!
-        </p>
         <p>
-          Do this for 3 days in a row (in order for 1 min each) for a stronger
-          and deeper initial impact and after that you can go out of order or
-          just focus on 1 or a few symbols you are attracted to. If you wish to
-          still go in order every time, that works. Always keep it to 15
-          minutes, even if you are using a few symbols and you can do it up to 3
-          times per day. Do not go over 15 minutes or over 3x/day as the brain
-          needs time to fully absorb and process the info, any more may burn you
-          out or just waste time.{" "}
+          Sources:{" "}
+          <Link className="underline" href="https://www.bashar.org/fivelaws">
+            Five Laws
+          </Link>{" "}
+          and{" "}
+          <Link className="underline" href="https://www.bashar.org/principles">
+            Basic Principles
+          </Link>
         </p>
       </div>
+      <section className="bg-violet-300 rounded p-3">
+        <h2 className="text-3xl mb-3">Seven Steps to Manifestation</h2>
+        <p className="mb-3">
+          Bashar presents the following as a sequence for approaching a desired
+          experience:
+        </p>
+        <ol className="my-3 list-decimal list-inside space-y-3">
+          <li>Picture what you would like to experience.</li>
+          <li>Connect with the enthusiasm that the idea inspires.</li>
+          <li>Consider the experience possible.</li>
+          <li>Accept that you can bring it about.</li>
+          <li>Set a clear intention rather than only wishing for it.</li>
+          <li>Let your behavior reflect that intention as if it were real.</li>
+          <li>Release expectations about whether it will happen.</li>
+        </ol>
+        <Link className="underline" href="https://www.bashar.org/sevensteps">
+          Source: Seven Sequential Steps of Manifestation
+        </Link>
+      </section>
       <div className="bg-emerald-500 rounded p-3">
         <h1 className="text-4xl mb-3 font-serif">
           Circumstances don&apos;t matter, only your state of being matters!
@@ -106,25 +144,30 @@ export default function Home() {
           Source: Basic Principles
         </Link>
       </section>
-      <section className="bg-violet-300 rounded p-3">
-        <h2 className="text-3xl mb-3">Seven Steps to Manifestation</h2>
+      <div className="bg-sky-500 rounded p-3">
+        <h1 className="text-3xl mb-3">Sacred Circuitry</h1>
         <p className="mb-3">
-          Bashar presents the following as a sequence for approaching a desired
-          experience:
+          Directions: Look at each one for 1 minute (In order from left to
+          right, top to bottom) and allow yourself to feel the different states
+          of each symbol, feel the activation of these states, observe and
+          absorb each symbol and the concept attached as you go through them. It
+          only takes 15 minutes to reprogram your brain to be more sensitive to
+          higher vibrational energy and function as a more loving, holistic,
+          multidimensional being with a broader view than just the physical. The
+          brain is like plastic and can be rewired/remolded after only 15
+          minutes. You are this flexible and this powerful!
         </p>
-        <ol className="my-3 list-decimal list-inside space-y-3">
-          <li>Picture what you would like to experience.</li>
-          <li>Connect with the enthusiasm that the idea inspires.</li>
-          <li>Consider the experience possible.</li>
-          <li>Accept that you can bring it about.</li>
-          <li>Set a clear intention rather than only wishing for it.</li>
-          <li>Let your behavior reflect that intention as if it were real.</li>
-          <li>Release expectations about whether it will happen.</li>
-        </ol>
-        <Link className="underline" href="https://www.bashar.org/sevensteps">
-          Source: Seven Sequential Steps of Manifestation
-        </Link>
-      </section>
+        <p>
+          Do this for 3 days in a row (in order for 1 min each) for a stronger
+          and deeper initial impact and after that you can go out of order or
+          just focus on 1 or a few symbols you are attracted to. If you wish to
+          still go in order every time, that works. Always keep it to 15
+          minutes, even if you are using a few symbols and you can do it up to 3
+          times per day. Do not go over 15 minutes or over 3x/day as the brain
+          needs time to fully absorb and process the info, any more may burn you
+          out or just waste time.{" "}
+        </p>
+      </div>
       <div className="bg-orange-500 rounded p-3 md:col-span-2">
         <div className="flex justify-between">
           <h1 className="text-3xl mb-3">Sacred Circuits</h1>
