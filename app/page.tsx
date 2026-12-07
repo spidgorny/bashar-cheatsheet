@@ -85,6 +85,46 @@ export default function Home() {
           Circumstances don&apos;t matter, only your state of being matters!
         </h1>
       </div>
+      <section className="bg-amber-400 rounded p-3">
+        <h2 className="text-3xl mb-3">Choice and Authenticity</h2>
+        <p className="mb-3">
+          Bashar describes personal choice as a constant and encourages living
+          as your genuine self, engaging fully with the present moment.
+        </p>
+        <Link className="underline" href="https://www.bashar.org/principles">
+          Source: Basic Principles
+        </Link>
+      </section>
+      <section className="bg-teal-400 rounded p-3">
+        <h2 className="text-3xl mb-3">Beliefs and Experience</h2>
+        <p className="mb-3">
+          In Bashar&apos;s teaching, beliefs, feelings, and actions work
+          together to shape the experiences a person attracts. Examining those
+          beliefs is an invitation to choose how you respond.
+        </p>
+        <Link className="underline" href="https://www.bashar.org/principles">
+          Source: Basic Principles
+        </Link>
+      </section>
+      <section className="bg-violet-300 rounded p-3">
+        <h2 className="text-3xl mb-3">Seven Steps to Manifestation</h2>
+        <p className="mb-3">
+          Bashar presents the following as a sequence for approaching a desired
+          experience:
+        </p>
+        <ol className="my-3 list-decimal list-inside space-y-3">
+          <li>Picture what you would like to experience.</li>
+          <li>Connect with the enthusiasm that the idea inspires.</li>
+          <li>Consider the experience possible.</li>
+          <li>Accept that you can bring it about.</li>
+          <li>Set a clear intention rather than only wishing for it.</li>
+          <li>Let your behavior reflect that intention as if it were real.</li>
+          <li>Release expectations about whether it will happen.</li>
+        </ol>
+        <Link className="underline" href="https://www.bashar.org/sevensteps">
+          Source: Seven Sequential Steps of Manifestation
+        </Link>
+      </section>
       <div className="bg-orange-500 rounded p-3">
         <div className="flex justify-between">
           <h1 className="text-3xl mb-3">Sacred Circuits</h1>
@@ -105,91 +145,91 @@ export default function Home() {
           <li>
             <figure>
               <Image src="/1.png" width={300} height={300} alt="" />
-              <caption className="text-center">Center</caption>
+              <figcaption className="text-center">Center</figcaption>
             </figure>
           </li>
           <li>
             <figure>
               <Image src="/2.png" width={300} height={300} alt="" />
-              <caption className="text-center">Expand</caption>
+              <figcaption className="text-center">Expand</figcaption>
             </figure>
           </li>
           <li>
             <figure>
               <Image src="/3.png" width={300} height={300} alt="" />
-              <caption className="text-center">Balance</caption>
+              <figcaption className="text-center">Balance</figcaption>
             </figure>
           </li>
           <li>
             <figure>
               <Image src="/4.png" width={300} height={300} alt="" />
-              <caption className="text-center">Prepare</caption>
+              <figcaption className="text-center">Prepare</figcaption>
             </figure>
           </li>
           <li>
             <figure>
               <Image src="/5.png" width={300} height={300} alt="" />
-              <caption className="text-center">Express</caption>
+              <figcaption className="text-center">Express</figcaption>
             </figure>
           </li>
           <li>
             <figure>
               <Image src="/6.png" width={300} height={300} alt="" />
-              <caption className="text-center">Extend</caption>
+              <figcaption className="text-center">Extend</figcaption>
             </figure>
           </li>
           <li>
             <figure>
               <Image src="/7.png" width={300} height={300} alt="" />
-              <caption className="text-center">Unlock</caption>
+              <figcaption className="text-center">Unlock</figcaption>
             </figure>
           </li>
           <li>
             <figure>
               <Image src="/8.png" width={300} height={300} alt="" />
-              <caption className="text-center">Flow</caption>
+              <figcaption className="text-center">Flow</figcaption>
             </figure>
           </li>
           <li>
             <figure>
               <Image src="/9.png" width={300} height={300} alt="" />
-              <caption className="text-center">Receive</caption>
+              <figcaption className="text-center">Receive</figcaption>
             </figure>
           </li>
           <li>
             <figure>
               <Image src="/10.png" width={300} height={300} alt="" />
-              <caption className="text-center">Relate</caption>
+              <figcaption className="text-center">Relate</figcaption>
             </figure>
           </li>
           <li>
             <figure>
               <Image src="/11.png" width={300} height={300} alt="" />
-              <caption className="text-center">Realize</caption>
+              <figcaption className="text-center">Realize</figcaption>
             </figure>
           </li>
           <li>
             <figure>
               <Image src="/12.png" width={300} height={300} alt="" />
-              <caption className="text-center">Act</caption>
+              <figcaption className="text-center">Act</figcaption>
             </figure>
           </li>
           <li>
             <figure>
               <Image src="/13.png" width={300} height={300} alt="" />
-              <caption className="text-center">Transform</caption>
+              <figcaption className="text-center">Transform</figcaption>
             </figure>
           </li>
           <li>
             <figure>
               <Image src="/14.png" width={300} height={300} alt="" />
-              <caption className="text-center">Connect</caption>
+              <figcaption className="text-center">Connect</figcaption>
             </figure>
           </li>
           <li>
             <figure>
               <Image src="/15.png" width={300} height={300} alt="" />
-              <caption className="text-center">Manifest</caption>
+              <figcaption className="text-center">Manifest</figcaption>
             </figure>
           </li>
         </ul>
