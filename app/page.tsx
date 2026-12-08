@@ -1,191 +1,120 @@
 import Link from "next/link";
+import page from "../public/page.json";
 import SacredCircuitsCarousel from "./sacred-circuits-carousel";
 
 export default function Home() {
+  const jsonUrl = `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/${page.footer.json}`;
+
   return (
-    <main className="grid grid-cols-1 md:grid-cols-3 max-w-7xl mx-auto px-3 py-3 gap-3 text-black">
-      <div className="bg-lime-500 rounded p-3">
-        <div className="flex justify-between">
-          <h1 className="text-3xl mb-3">
-            <span>The Formula</span>
-          </h1>
-          <span>
-            <Link
-              className="underline"
-              href="https://d11n7da8rpqbjy.cloudfront.net/basharet/1832_1708988558001Formula.pdf?kuid=04106a28-b725-4166-8f6a-14986af68a9f&kref=dHfjznGvImXc"
-            >
-              Details
-            </Link>
-          </span>
+    <>
+      <main className="grid grid-cols-1 md:grid-cols-3 max-w-7xl mx-auto px-3 py-3 gap-3 text-black">
+        <div className="bg-lime-500 rounded p-3">
+          <div className="flex justify-between">
+            <h1 className="text-3xl mb-3">
+              <span>{page.formula.title}</span>
+            </h1>
+            <span>
+              <Link className="underline" href={page.formula.links[0].url}>
+                {page.formula.links[0].label}
+              </Link>
+            </span>
+          </div>
+          <p className="mb-3">{page.formula.introduction}</p>
+          <ol className="my-3 list-decimal list-inside space-y-3">
+            {page.formula.steps.map((step) => (
+              <li key={step}>{step}</li>
+            ))}
+          </ol>
         </div>
-        <p className="mb-3">
-          Bashar&apos;s follow your excitement formula is the key to being your
-          True Self and living your dreams!
-        </p>
-        <ol className="my-3 list-decimal list-inside space-y-3">
-          <li>
-            Act on your excitement, your passion, whatever is most exciting to
-            you, in the moment. Do this every moment that you can.
-          </li>
-          <li>
-            Do this to the best of your ability. Take it as far as you can go
-            until you cannot take it any further.
-          </li>
-          <li>
-            Act on your excitement/passion with absolutely no insistence,
-            assumption or expectation of what the outcome should be.
-          </li>
-          <li>
-            Choose to remain in a positive state regardless of what happens.
-          </li>
-          <li>
-            Constantly investigate your belief systems. Release & replace the
-            un-preferred beliefs: fear-based beliefs, and the beliefs not in
-            alignment with who you prefer to be.
-          </li>
-        </ol>
-      </div>
-      <div className="bg-pink-500 rounded p-3">
-        <h1 className="text-3xl mb3">The Five Laws of Creation</h1>
-        <p>In Bashar&apos;s teaching:</p>
-        <ol className="my-3 list-decimal list-inside space-y-3">
-          <li>
-            <strong>You exist</strong>
-            <p className="mt-1">
-              Consciousness is understood as enduring rather than ending. Its
-              expression can take different forms over time.
-            </p>
-          </li>
-          <li>
-            <strong>Everything is here and now</strong>
-            <p className="mt-1">
-              All experiences are viewed as perspectives on a single present
-              moment. From that perspective, the past and future are related to
-              how the present is experienced.
-            </p>
-          </li>
-          <li>
-            <strong>The One is the All and the All are the One</strong>
-            <p className="mt-1">
-              Each individual is seen as an expression of a larger whole.
-              Separation is a perspective within an interconnected creation.
-            </p>
-          </li>
-          <li>
-            <strong>What you put out is what you get back</strong>
-            <p className="mt-1">
-              Bashar connects a person&apos;s experiences with the interaction
-              of beliefs, emotions, and actions. Becoming aware of these can
-              help a person make more intentional choices.
-            </p>
-          </li>
-          <li>
-            <strong>Everything changes, except the first 4 Laws</strong>
-            <p className="mt-1">
-              Forms and circumstances are understood to be continually changing.
-              The first four laws are presented as the constant framework
-              within which those changes occur.
-            </p>
-          </li>
-        </ol>
-        <p>
-          Sources:{" "}
-          <Link className="underline" href="https://www.bashar.org/fivelaws">
-            Five Laws
-          </Link>{" "}
-          and{" "}
-          <Link className="underline" href="https://www.bashar.org/principles">
-            Basic Principles
+        <div className="bg-pink-500 rounded p-3">
+          <h1 className="text-3xl mb3">{page.fiveLaws.title}</h1>
+          <p>{page.fiveLaws.introduction}</p>
+          <ol className="my-3 list-decimal list-inside space-y-3">
+            {page.fiveLaws.laws.map((law) => (
+              <li key={law.title}>
+                <strong>{law.title}</strong>
+                <p className="mt-1">{law.explanation}</p>
+              </li>
+            ))}
+          </ol>
+          <p>
+            Sources:{" "}
+            <Link className="underline" href={page.fiveLaws.links[0].url}>
+              {page.fiveLaws.links[0].label}
+            </Link>{" "}
+            and{" "}
+            <Link className="underline" href={page.fiveLaws.links[1].url}>
+              {page.fiveLaws.links[1].label}
+            </Link>
+          </p>
+        </div>
+        <section className="bg-violet-300 rounded p-3">
+          <h2 className="text-3xl mb-3">{page.manifestation.title}</h2>
+          <p className="mb-3">{page.manifestation.introduction}</p>
+          <ol className="my-3 list-decimal list-inside space-y-3">
+            {page.manifestation.steps.map((step) => (
+              <li key={step}>{step}</li>
+            ))}
+          </ol>
+          <Link className="underline" href={page.manifestation.links[0].url}>
+            {page.manifestation.links[0].label}
           </Link>
-        </p>
-      </div>
-      <section className="bg-violet-300 rounded p-3">
-        <h2 className="text-3xl mb-3">Seven Steps to Manifestation</h2>
-        <p className="mb-3">
-          Bashar presents the following as a sequence for approaching a desired
-          experience:
-        </p>
-        <ol className="my-3 list-decimal list-inside space-y-3">
-          <li>Picture what you would like to experience.</li>
-          <li>Connect with the enthusiasm that the idea inspires.</li>
-          <li>Consider the experience possible.</li>
-          <li>Accept that you can bring it about.</li>
-          <li>Set a clear intention rather than only wishing for it.</li>
-          <li>Let your behavior reflect that intention as if it were real.</li>
-          <li>Release expectations about whether it will happen.</li>
-        </ol>
-        <Link className="underline" href="https://www.bashar.org/sevensteps">
-          Source: Seven Sequential Steps of Manifestation
-        </Link>
-      </section>
-      <div className="bg-emerald-500 rounded p-3">
-        <h1 className="text-4xl mb-3 font-serif">
-          Circumstances don&apos;t matter, only your state of being matters!
-        </h1>
-      </div>
-      <section className="bg-amber-400 rounded p-3">
-        <h2 className="text-3xl mb-3">Choice and Authenticity</h2>
-        <p className="mb-3">
-          Bashar describes personal choice as a constant and encourages living
-          as your genuine self, engaging fully with the present moment.
-        </p>
-        <Link className="underline" href="https://www.bashar.org/principles">
-          Source: Basic Principles
-        </Link>
-      </section>
-      <section className="bg-teal-400 rounded p-3">
-        <h2 className="text-3xl mb-3">Beliefs and Experience</h2>
-        <p className="mb-3">
-          In Bashar&apos;s teaching, beliefs, feelings, and actions work
-          together to shape the experiences a person attracts. Examining those
-          beliefs is an invitation to choose how you respond.
-        </p>
-        <Link className="underline" href="https://www.bashar.org/principles">
-          Source: Basic Principles
-        </Link>
-      </section>
-      <div className="bg-sky-500 rounded p-3">
-        <h1 className="text-3xl mb-3">Sacred Circuitry</h1>
-        <p className="mb-3">
-          Directions: Look at each one for 1 minute (In order from left to
-          right, top to bottom) and allow yourself to feel the different states
-          of each symbol, feel the activation of these states, observe and
-          absorb each symbol and the concept attached as you go through them. It
-          only takes 15 minutes to reprogram your brain to be more sensitive to
-          higher vibrational energy and function as a more loving, holistic,
-          multidimensional being with a broader view than just the physical. The
-          brain is like plastic and can be rewired/remolded after only 15
-          minutes. You are this flexible and this powerful!
-        </p>
-        <p>
-          Do this for 3 days in a row (in order for 1 min each) for a stronger
-          and deeper initial impact and after that you can go out of order or
-          just focus on 1 or a few symbols you are attracted to. If you wish to
-          still go in order every time, that works. Always keep it to 15
-          minutes, even if you are using a few symbols and you can do it up to 3
-          times per day. Do not go over 15 minutes or over 3x/day as the brain
-          needs time to fully absorb and process the info, any more may burn you
-          out or just waste time.{" "}
-        </p>
-      </div>
-      <div className="bg-orange-500 rounded p-3 md:col-span-2">
-        <div className="flex justify-between">
-          <h1 className="text-3xl mb-3">Sacred Circuits</h1>
-          <div>
+        </section>
+        <div className="bg-emerald-500 rounded p-3">
+          <h1 className="text-4xl mb-3 font-serif">{page.motto.title}</h1>
+        </div>
+        <section className="bg-amber-400 rounded p-3">
+          <h2 className="text-3xl mb-3">{page.authenticity.title}</h2>
+          {page.authenticity.paragraphs.map((paragraph) => (
+            <p className="mb-3" key={paragraph}>
+              {paragraph}
+            </p>
+          ))}
+          <Link className="underline" href={page.authenticity.links[0].url}>
+            {page.authenticity.links[0].label}
+          </Link>
+        </section>
+        <section className="bg-teal-400 rounded p-3">
+          <h2 className="text-3xl mb-3">{page.beliefs.title}</h2>
+          {page.beliefs.paragraphs.map((paragraph) => (
+            <p className="mb-3" key={paragraph}>
+              {paragraph}
+            </p>
+          ))}
+          <Link className="underline" href={page.beliefs.links[0].url}>
+            {page.beliefs.links[0].label}
+          </Link>
+        </section>
+        <div className="bg-sky-500 rounded p-3">
+          <h1 className="text-3xl mb-3">{page.circuitry.title}</h1>
+          {page.circuitry.paragraphs.map((paragraph, index) => (
+            <p className={index === 0 ? "mb-3" : undefined} key={paragraph}>
+              {paragraph}
+            </p>
+          ))}
+        </div>
+        <div className="bg-orange-500 rounded p-3 md:col-span-2">
+          <div className="flex justify-between">
+            <h1 className="text-3xl mb-3">{page.circuits.title}</h1>
             <div>
-              <Link href="https://d11n7da8rpqbjy.cloudfront.net/basharet/1847_1708989106891Sacred_Circuitry.pdf?kuid=04106a28-b725-4166-8f6a-14986af68a9f&kref=dHfjznGvImXc">
-                Details
-              </Link>
-            </div>
-            <div>
-              <Link href="https://www.pinterest.com/pin/709528116296260473/">
-                Pinterest
-              </Link>
+              {page.circuits.links.map((link) => (
+                <div key={link.url}>
+                  <Link href={link.url}>{link.label}</Link>
+                </div>
+              ))}
             </div>
           </div>
+          <SacredCircuitsCarousel circuits={page.circuits.images} />
         </div>
-        <SacredCircuitsCarousel />
-      </div>
-    </main>
+      </main>
+      <footer className="mx-auto flex max-w-7xl flex-wrap gap-4 border-t border-gray-300 px-3 py-4 text-sm text-black">
+        <a className="underline" href={page.footer.github}>
+          GitHub
+        </a>
+        <a className="underline" href={jsonUrl}>
+          JSON version
+        </a>
+      </footer>
+    </>
   );
 }

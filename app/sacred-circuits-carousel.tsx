@@ -3,28 +3,14 @@
 import Image from "next/image";
 import { useRef, useState } from "react";
 
-const circuits = [
-  "Center",
-  "Expand",
-  "Balance",
-  "Prepare",
-  "Express",
-  "Extend",
-  "Unlock",
-  "Flow",
-  "Receive",
-  "Relate",
-  "Realize",
-  "Act",
-  "Transform",
-  "Connect",
-  "Manifest",
-];
-
-export default function SacredCircuitsCarousel() {
+export default function SacredCircuitsCarousel({
+  circuits,
+}: {
+  circuits: { caption: string; src: string }[];
+}) {
   const [index, setIndex] = useState(0);
   const dialogRef = useRef<HTMLDialogElement>(null);
-  const imageSrc = `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/${index + 1}.png`;
+  const imageSrc = `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/${circuits[index].src}`;
 
   function showPrevious() {
     setIndex((current) => (current - 1 + circuits.length) % circuits.length);
@@ -44,7 +30,7 @@ export default function SacredCircuitsCarousel() {
         <button
           type="button"
           className="mx-auto block max-w-full cursor-zoom-in rounded focus-visible:outline-2 focus-visible:outline-offset-2"
-          aria-label={`Open ${circuits[index]} in full screen`}
+          aria-label={`Open ${circuits[index].caption} in full screen`}
           onClick={() => dialogRef.current?.showModal()}
         >
           <Image
@@ -56,7 +42,7 @@ export default function SacredCircuitsCarousel() {
           />
         </button>
         <figcaption className="text-center mt-2">
-          {circuits[index]} ({index + 1} of {circuits.length})
+          {circuits[index].caption} ({index + 1} of {circuits.length})
         </figcaption>
       </figure>
       <div className="flex justify-between gap-3 mt-4">
@@ -117,7 +103,7 @@ export default function SacredCircuitsCarousel() {
               />
             </div>
             <figcaption className="mt-2 text-center">
-              {circuits[index]} ({index + 1} of {circuits.length})
+              {circuits[index].caption} ({index + 1} of {circuits.length})
             </figcaption>
           </figure>
           <div className="mt-4 flex justify-between gap-3">
