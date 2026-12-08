@@ -40,7 +40,27 @@ test("every circuit has a unique caption and a local image", () => {
   assert.equal(new Set(images.map((image) => image.src)).size, images.length);
   for (const image of images) {
     assert.ok(image.caption);
-    assert.match(image.src, /^\d+\.png$/);
+    assert.match(image.src, /^\d+\.svg$/);
     assert.ok(existsSync(new URL(`../public/${image.src}`, import.meta.url)));
+  }
+});
+
+test("circuit SVGs use geometric strokes and circles", () => {
+  for (const { src } of page.circuits.images) {
+    const svg = readFileSync(new URL(`../public/${src}`, import.meta.url), "utf8");
+    assert.match(svg, /<path d="[^"]+"\/>/);
+    assert.match(svg, /<circle /);
+    assert.match(svg, /stroke=/);
+    assert.doesNotMatch(svg, /<image\b/);
+  }
+});
+
+test("circuit SVGs have transparent backgrounds and hollow circles", () => {
+  for (const { src } of page.circuits.images) {
+    const svg = readFileSync(new URL(`../public/${src}`, import.meta.url), "utf8");
+    const artwork = svg.replace(/<defs>[\s\S]*?<\/defs>/, "");
+    assert.match(svg, /<mask\b/);
+    assert.doesNotMatch(artwork, /<rect\b|fill="#fff"/);
+    assert.match(artwork, /<circle\b[^>]*\/>/);
   }
 });

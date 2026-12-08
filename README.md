@@ -1,54 +1,37 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Bashar Teachings Cheat Sheet
 
-## Getting Started
+A quick reference to Bashar's teachings, including the Formula, the Five Laws
+of Creation, the Seven Steps to Manifestation, and Sacred Circuitry.
 
-First, run the development server:
+**[View the cheat sheet on GitHub Pages](https://spidgorny.github.io/bashar-cheatsheet/)**
+
+The Sacred Circuits gallery displays transparent SVG diagrams. Click an image
+to open the full-screen viewer, which advances automatically every 60 seconds;
+manual navigation restarts the timer.
+
+## Development
+
+Install dependencies and start the local server:
 
 ```bash
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000). Page content and circuit
+image references are stored in `public/page.json`, which is also available
+from the site's footer.
 
-Page content and circuit image references live in `public/page.json`. The page
-renders from this file, which is also available as the linked JSON version.
-Edit `app/page.tsx` to change the layout.
+## Deployment
 
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
+Pushes to `master` deploy to GitHub Pages through GitHub Actions. The workflow
+can also be run manually from the Actions tab. In the repository's Pages
+settings, the build and deployment source must be set to **GitHub Actions**.
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
-
-## Deploy on GitHub Pages
-
-In the repository's **Settings → Pages**, set the build and deployment source
-to **GitHub Actions**. The Pages workflow deploys pushes to `master` and can
-also be started manually from the Actions tab. It uses the configured Pages
-base path, including the repository subpath when applicable.
-
-To build the Pages export locally:
+To build the static site locally:
 
 ```bash
 GITHUB_PAGES=true NEXT_PUBLIC_BASE_PATH=/bashar-cheatsheet npm run build
 ```
 
-The static site is written to `out/`. Ordinary builds continue to use the
-standard Next.js server configuration.
+The generated site is written to `out/`.
