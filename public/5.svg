@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 304 304" width="304" height="304">
+  <defs>
+    <mask id="cutouts" maskUnits="userSpaceOnUse" x="0" y="0" width="304" height="304">
+      <rect width="304" height="304" fill="#fff"/>
+      <circle cx="151" cy="154" r="16" fill="#000"/>
+    </mask>
+  </defs>
+  <g fill="none" stroke="#333" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <g mask="url(#cutouts)">
+      <path d="M114 94V217 M188 94V213 M27 114H114 M27 154H262 M27 194H114 M188 114H262 M188 194H262"/>
+    </g>
+    <circle cx="151" cy="154" r="16"/>
+  </g>
+</svg>
